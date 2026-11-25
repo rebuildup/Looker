@@ -1,0 +1,17 @@
+^D[1;96mRecordフォルダ:[0m /Users/rebui/looker-demo
+[96m作成が必要なフォルダ:[0m 6
+📁 /Users/rebui/looker-demo/screen capture/2025/202509
+📁 /Users/rebui/looker-demo/screen capture/202611
+📁 /Users/rebui/looker-demo/screen record
+📁 /Users/rebui/looker-demo/screen record/202611
+📁 /Users/rebui/looker-demo/voice record
+📁 /Users/rebui/looker-demo/voice record/202611
+[96mファイル操作数:[0m 6
+✎ /Users/rebui/looker-demo/Screenshot 2025-09-14 at 18.05.12.png → /Users/rebui/looker-demo/screen capture/2025/202509/20250914180512_screen-capture.png
+✎ /Users/rebui/looker-demo/Screenshot 2026-11-20 at 10.30.00.png → /Users/rebui/looker-demo/screen capture/202611/20261120103000_screen-capture.png
+✎ /Users/rebui/looker-demo/design-mockup-final.png → /Users/rebui/looker-demo/screen capture/202611/20261121190000_screen-capture.png
+⇢ /Users/rebui/looker-demo/screen capture/20261118143000_screen-capture.png → /Users/rebui/looker-demo/screen capture/202611/20261118143000_screen-capture.png
+✎ /Users/rebui/looker-demo/screen-recording-2026-11-21.mov → /Users/rebui/looker-demo/screen record/202611/20261121143000_screen-record.mov
+✎ /Users/rebui/looker-demo/voice memo 2026-11-22.m4a → /Users/rebui/looker-demo/voice record/202611/20261122101500_voice-record.m4a
+
+--apply を付けると、上記の変更を適用します。

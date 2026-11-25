@@ -1,0 +1,44 @@
+^D[1;96mRecordフォルダ:[0m /Users/rebui/looker-demo
+[96m作成が必要なフォルダ:[0m 6
+📁 /Users/rebui/looker-demo/screen capture/2025/202509
+📁 /Users/rebui/looker-demo/screen capture/202611
+📁 /Users/rebui/looker-demo/screen record
+📁 /Users/rebui/looker-demo/screen record/202611
+📁 /Users/rebui/looker-demo/voice record
+📁 /Users/rebui/looker-demo/voice record/202611
+[96mファイル操作数:[0m 6
+✎ /Users/rebui/looker-demo/Screenshot 2025-09-14 at 18.05.12.png → /Users/rebui/looker-demo/screen capture/2025/202509/20250914180512_screen-capture.png
+✎ /Users/rebui/looker-demo/Screenshot 2026-11-20 at 10.30.00.png → /Users/rebui/looker-demo/screen capture/202611/20261120103000_screen-capture.png
+✎ /Users/rebui/looker-demo/design-mockup-final.png → /Users/rebui/looker-demo/screen capture/202611/20261121190000_screen-capture.png
+⇢ /Users/rebui/looker-demo/screen capture/20261118143000_screen-capture.png → /Users/rebui/looker-demo/screen capture/202611/20261118143000_screen-capture.png
+✎ /Users/rebui/looker-demo/screen-recording-2026-11-21.mov → /Users/rebui/looker-demo/screen record/202611/20261121143000_screen-record.mov
+✎ /Users/rebui/looker-demo/voice memo 2026-11-22.m4a → /Users/rebui/looker-demo/voice record/202611/20261122101500_voice-record.m4a
+[94mℹ フォルダを作成中... (6 件)[0m
+[94mℹ   [1/6] 作成: /Users/rebui/looker-demo/screen capture/2025/202509[0m
+[94mℹ   [2/6] 作成: /Users/rebui/looker-demo/screen capture/202611[0m
+[94mℹ   [3/6] 作成: /Users/rebui/looker-demo/screen record[0m
+[94mℹ   [4/6] 作成: /Users/rebui/looker-demo/screen record/202611[0m
+[94mℹ   [5/6] 作成: /Users/rebui/looker-demo/voice record[0m
+[94mℹ   [6/6] 作成: /Users/rebui/looker-demo/voice record/202611[0m
+[94mℹ 
+ファイルを移動中... (6 件)[0m
+[94mℹ   [1/6] /Users/rebui/looker-demo/Screenshot 2025-09-14 at 18.05.12.png -> /Users/rebui/looker-demo/screen capture/2025/202509/20250914180512_screen-capture.png[0m
+[94mℹ   [2/6] /Users/rebui/looker-demo/Screenshot 2026-11-20 at 10.30.00.png -> /Users/rebui/looker-demo/screen capture/202611/20261120103000_screen-capture.png[0m
+[94mℹ   [3/6] /Users/rebui/looker-demo/design-mockup-final.png -> /Users/rebui/looker-demo/screen capture/202611/20261121190000_screen-capture.png[0m
+[94mℹ   [4/6] /Users/rebui/looker-demo/screen capture/20261118143000_screen-capture.png -> /Users/rebui/looker-demo/screen capture/202611/20261118143000_screen-capture.png[0m
+[94mℹ   [5/6] /Users/rebui/looker-demo/screen-recording-2026-11-21.mov -> /Users/rebui/looker-demo/screen record/202611/20261121143000_screen-record.mov[0m
+[94mℹ   [6/6] /Users/rebui/looker-demo/voice memo 2026-11-22.m4a -> /Users/rebui/looker-demo/voice record/202611/20261122101500_voice-record.m4a[0m
+[94mℹ 
+空フォルダをクリーンアップ中...[0m
+[90m──────────────────────────────────────────────[0m
+[1;92m✓ 処理サマリ: フォルダ 6 作成 (成功 6 / 失敗 0), ファイル操作 6 件 (成功 6 / 競合スキップ 0 / 失敗 0)[0m
+[1;92m✓ 
+すべての処理が完了しました。[0m
+
+=== 整理後のフォルダ ===
+/Users/rebui/looker-demo/screen capture/2025/202509/20250914180512_screen-capture.png
+/Users/rebui/looker-demo/screen capture/202611/20261118143000_screen-capture.png
+/Users/rebui/looker-demo/screen capture/202611/20261120103000_screen-capture.png
+/Users/rebui/looker-demo/screen capture/202611/20261121190000_screen-capture.png
+/Users/rebui/looker-demo/screen record/202611/20261121143000_screen-record.mov
+/Users/rebui/looker-demo/voice record/202611/20261122101500_voice-record.m4a

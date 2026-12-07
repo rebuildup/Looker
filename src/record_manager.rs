@@ -299,9 +299,9 @@ impl RecordManager {
             UI::info(&format!("\nファイルを移動中... ({} 件)", actions_total));
         }
         for (idx, action) in effective_actions.iter().enumerate() {
-            if let Some(parent) = action.target.parent() {
-                if !parent.exists() {
-                    if let Err(e) = fs::create_dir_all(parent) {
+            if let Some(parent) = action.target.parent()
+                && !parent.exists()
+                    && let Err(e) = fs::create_dir_all(parent) {
                         actions_failed_err += 1;
                         UI::warning(&format!(
                             "  [{}] 親フォルダ作成失敗: {} ({})",
@@ -312,8 +312,6 @@ impl RecordManager {
                         // 親フォルダが作れないと移動できないので次へ
                         continue;
                     }
-                }
-            }
 
             match fs::rename(&action.source, &action.target) {
                 Ok(_) => {
@@ -637,11 +635,10 @@ impl RecordManager {
                 prefix_with_ext.to_string()
             };
 
-            if let Some((head, tail)) = prefix.rsplit_once('-') {
-                if !tail.is_empty() && tail.chars().all(|c| c.is_ascii_digit()) {
+            if let Some((head, tail)) = prefix.rsplit_once('-')
+                && !tail.is_empty() && tail.chars().all(|c| c.is_ascii_digit()) {
                     prefix = head.to_string();
                 }
-            }
 
             return prefix;
         }

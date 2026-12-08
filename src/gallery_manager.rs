@@ -119,19 +119,18 @@ impl GalleryManager {
             // YYYYMMDD_projectname パターンをチェック
             if let Some((date_part, project_part)) = Self::extract_project_pattern(&file_name) {
                 // 親ディレクトリ名もチェック
-                if let Some(parent_dir) = file.parent() {
-                    if let Some(dir_name) = parent_dir.file_name() {
+                if let Some(parent_dir) = file.parent()
+                    && let Some(dir_name) = parent_dir.file_name() {
                         let dir_str = dir_name.to_string_lossy();
                         
                         // ディレクトリ名が YYYYMMDD_projectname 形式で、
                         // ファイル名のプロジェクト部分と一致する場合
-                        if let Some((dir_date, dir_project)) = Self::extract_project_pattern(&dir_str) {
-                            if dir_project == project_part {
+                        if let Some((dir_date, dir_project)) = Self::extract_project_pattern(&dir_str)
+                            && dir_project == project_part {
                                 let key = format!("{}_{}", dir_date, dir_project);
                                 matches.insert(key, file.clone());
                                 continue;
                             }
-                        }
                         
                         // ディレクトリ名がプロジェクト名と部分一致する場合
                         if dir_str.contains(&project_part) {
@@ -139,7 +138,6 @@ impl GalleryManager {
                             matches.insert(key, file.clone());
                         }
                     }
-                }
             }
         }
         
